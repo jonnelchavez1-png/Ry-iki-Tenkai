@@ -37,6 +37,12 @@
     "sameAs": ["https://www.linkedin.com/in/nhe1l"]
   }
   </script>
+<style>
+/* AnyJuanPOS featured video: same column and position as the old photo, 16:9 so it fills the box exactly */
+.project-feature .shot-video{background:#000}
+.project-feature .shot-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0}
+.project-feature a.go{text-decoration:none}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -181,12 +187,9 @@
           <p>When I run into a repetitive or messy process, I like to try fixing it with a small tool. These are the ones I&rsquo;ve built or am building.</p>
         </div>
 
-        <a class="project-feature reveal" href="/projects/anyjuanpos" aria-label="AnyJuanPOS — view project details">
-          <div class="shot">
-            <picture>
-              <source type="image/webp" srcset="/assets/anyjuanpos-login-home.webp">
-              <img src="/assets/anyjuanpos-login-home.jpg" width="1200" height="975" loading="lazy" alt="The AnyJuanPOS sign-in screen on a laptop in a café">
-            </picture>
+        <article class="project-feature reveal" aria-label="AnyJuanPOS">
+          <div class="shot shot-video">
+            <iframe src="https://www.youtube-nocookie.com/embed/n6BG3G6IRag?rel=0&amp;modestbranding=1&amp;playsinline=1" title="AnyJuanPOS: product video" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
           </div>
           <div>
             <span class="badge">Featured project</span>
@@ -194,9 +197,9 @@
             <p>A web-based point-of-sale and business management app. It works offline and syncs when you&rsquo;re back online, and a dashboard tracks your overall income and expenses so you can see whether your business is thriving or falling.</p>
             <p>Not only for retailers: it can be adjusted to fit the way your business runs. Tax-report ready, easy to manage, and budget-friendly for anyone starting out. Use it on a mobile phone, tablet, PC or laptop, or install it as an app that keeps working offline.</p>
             <p>Want to try or test it? Trial and testing are available on request. Just let me know.</p>
-            <span class="go">View project details <span aria-hidden="true">&rarr;</span></span>
+            <a class="go" href="/projects/anyjuanpos" aria-label="AnyJuanPOS: view project details">View project details <span aria-hidden="true">&rarr;</span></a>
           </div>
-        </a>
+        </article>
 
         <div class="pj-more reveal" role="region" aria-roledescription="carousel" aria-label="More projects">
           <div class="pj-head"><h3>More projects</h3>

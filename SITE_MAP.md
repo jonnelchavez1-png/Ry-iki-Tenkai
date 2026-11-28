@@ -48,6 +48,7 @@ Also exists: projects/allaboutpdf.html, projects/retailer-pos.html (not in carou
 - Confirm 2026-11-22 changes work after upload.
 
 ## Log
+- 2026-11-28: Home featured AnyJuanPOS block: the photo is replaced by the embedded ad video (YouTube n6BG3G6IRag, youtube-nocookie, lazy iframe, 16:9, same column). Card is an <article>; only "View project details" links to the project page. CSS inline in index.html. Pending: confirm it plays live.
 - 2026-11-28: About photo gallery replaced by the photo intro. Its css/js live in the site root (uploaded flat), index.html links /photo-intro.css and /photo-intro.js. Pending: confirm it works live.
 - 2026-11-28: Smart Document Processor replaced by AnyJuanCLERK (page, 5 screenshots with sample data only, hero, card, icon, redirect, links, chatbot text). AI check is not connected yet, so the copy says so.
 - 2026-11-27: AnyCALENDARIO replaced by AnyJuanMEET (page, 8 screenshots with personal details hidden, card, redirect).
