@@ -931,3 +931,13 @@ body:has(dialog[open]) { overflow: hidden; }
 .wd-path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.78rem; color: var(--muted); }
 .wd-go { margin-left: auto; }
 .wd-note { font-size: 0.85rem; color: var(--muted); margin: 0.9rem 0 0; }
+
+/* website cards: "More screens" thumbnails (additive) */
+.wd-more { padding: 0 1.4rem 1.4rem; }
+.wd-more h4 { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 0 0 0.7rem; }
+.wd-more-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+@media (max-width: 52rem) { .wd-more-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 30rem) { .wd-more-grid { grid-template-columns: 1fr; } }
+.wd-more-grid .shot-fig { margin: 0; }
+.wd-more-grid .shot-fig img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top; display: block; border: 1px solid var(--line); border-radius: 2px; }
+.wd-more-grid figcaption { font-size: 0.8rem; color: var(--muted); margin-top: 0.4rem; }
