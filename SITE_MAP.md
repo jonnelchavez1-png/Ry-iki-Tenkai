@@ -14,21 +14,23 @@ Read this first. Open only the file the request touches.
 ## index.html sections (in order)
 - #about (intro + photo/video block)
 - #services: "How I can help" cards i.-vii. Card i. is the wide "Current area" card (Ongoing development chips). Card iv. = Order & supply chain coordination (circular SVG diagram + "How the loop works" in More detail).
-- Featured project: AnyJuanPOS (`.project-feature`)
-- #projects: "More projects" carousel (`ul.pj-track`, js/projects.js). Counter text "1-4 of 7".
+- Featured projects (two `.project-feature` blocks): AnyJuanPOS (video), then AnyJuanApp (`.is-flip`, mirrored; sample picture, Google Play text only, no store link yet)
+- #projects: "More projects" carousel (`ul.pj-track`, js/projects.js). Counter text "1-4 of 8".
 - Tools, Experience, Contact (see file)
 
 ## More projects carousel order
-1. AnyJuanMEET  -> /projects/anyjuanmeet (old /projects/anycalendario redirects here via _redirects)
-2. TEGOWA  -> /projects/tegowa
-3. AnyJuanCLERK  -> /projects/anyjuanclerk (old /projects/document-processor redirects here via _redirects)
-4. AnyJuandraft  -> /projects/anyjuandraft (old /projects/outlook-email-templates redirects here via _redirects)
-5. AnyJuanPDF  -> /projects/anyjuanpdf
-6. Automation & integration tool  -> /projects/automation-integration
-7. More small tools  -> /projects/small-tools
+1. Website design & build  -> /projects/website-design-build ("Service" chip; client cards hold SAMPLE content until real details are added)
+2. AnyJuanMEET  -> /projects/anyjuanmeet (old /projects/anycalendario redirects here via _redirects)
+3. AnyJuanPDF  -> /projects/anyjuanpdf
+4. AnyJuanCLERK  -> /projects/anyjuanclerk (old /projects/document-processor redirects here via _redirects)
+5. AnyJuandraft  -> /projects/anyjuandraft (old /projects/outlook-email-templates redirects here via _redirects)
+6. TEGOWA  -> /projects/tegowa
+7. Automation & integration tool  -> /projects/automation-integration
+8. More small tools  -> /projects/small-tools
 
 Prev/Next links at the bottom of each project page (`nav.pj-pn`) follow this order.
-AnyJuanPOS (featured) has no prev/next; AnyJuanMEET's "previous" points to it and small-tools' "next" points to it.
+AnyJuanPOS (featured) has no prev/next; website-design-build's "previous" points to it and small-tools' "next" points to it.
+projects/anyjuanapp.html is a "Details coming soon" stub (noindex, not in sitemap.xml). Add it to sitemap.xml and remove noindex once it has real content.
 Also exists: projects/allaboutpdf.html, projects/retailer-pos.html (not in carousel).
 
 ## CSS / JS
@@ -45,9 +47,15 @@ Also exists: projects/allaboutpdf.html, projects/retailer-pos.html (not in carou
 
 ## Pending
 - AnyJuanMEET: send the SVG logo for a sharper icon (current one is cropped from a screenshot). Add a live demo link if one should be public.
-- Confirm 2026-11-22 changes work after upload.
+- Confirm 2026-11-22 changes work after upload (card iv diagram, "Ongoing development" wording).
+- Confirm 2026-11-28 photo intro and project cards work live.
+- Branch `website-design-build` (2026-12-18): check, then merge. Website design & build page: add real client names, screenshots, page maps, tools, live links (all three cards are samples). Confirm services list (design, build, maintenance) and the "How a project goes" steps.
+- AnyJuanApp: add Google Play link, video, screenshots, description; replace sample picture.
+- AnyJuanPOS: add back installable / internet details once confirmed what it really does. Check the YouTube ad itself does not say offline.
+- AI assistant: only a chip "AI assistant (in planning)" in card i.; make it a project when a demo exists.
 
 ## Log
+- 2026-12-18 (branch website-design-build): POS offline claims removed (home, project page incl. offline-sync screenshot figure, chatbot). New Website design & build page + carousel slide 1 (8 slides, order changed: PDF moved up, TEGOWA moved down, prev/next updated). Second featured block AnyJuanApp + stub page. Icons #i-web, #i-app. Chatbot: websites + AnyJuanApp answers. New CSS appended (`.wd-*`, `.is-flip`, `.pj-chip.service`). Sample images: assets/website-design-build-card.webp, anyjuanapp-sample.webp, assets/websites/sample-*.webp. MEET logo trace not applied (preview only).
 - 2026-11-28: Home featured AnyJuanPOS block: the photo is replaced by the embedded ad video (YouTube n6BG3G6IRag, youtube-nocookie, lazy iframe, 16:9, same column). Card is an <article>; only "View project details" links to the project page. CSS inline in index.html. Pending: confirm it plays live.
 - 2026-11-28: About photo gallery replaced by the photo intro. Its css/js live in the site root (uploaded flat), index.html links /photo-intro.css and /photo-intro.js. Pending: confirm it works live.
 - 2026-11-28: Smart Document Processor replaced by AnyJuanCLERK (page, 5 screenshots with sample data only, hero, card, icon, redirect, links, chatbot text). AI check is not connected yet, so the copy says so.
