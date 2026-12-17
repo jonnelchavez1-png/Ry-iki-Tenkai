@@ -906,3 +906,28 @@ body:has(dialog[open]) { overflow: hidden; }
 .wd-steps { margin: 1rem 0 0; padding-left: 1.2rem; max-width: 44rem; }
 .wd-steps li { margin-bottom: 0.6rem; }
 @media (max-width: 52rem) { .wd-body { grid-template-columns: 1fr; } }
+
+/* website cards: visit link + "</> View all pages" list (additive) */
+.wd-foot { display: grid; gap: 1rem; }
+.wd-visit { margin: 0; }
+.wd-pending { font-size: 0.9rem; color: var(--muted); border: 1px dashed var(--line); padding: 0.4rem 0.8rem; border-radius: 2px; display: inline-block; }
+.wd-pages-box { border: 1px solid var(--line); border-radius: 3px; background: var(--paper); }
+.wd-pages-box summary { cursor: pointer; list-style: none; display: flex; align-items: center; gap: 0.7rem; padding: 0.75rem 1rem; font-weight: 600; }
+.wd-pages-box summary::-webkit-details-marker { display: none; }
+.wd-pages-box summary::after { content: "+"; margin-left: auto; font-size: 1.3rem; line-height: 1; color: var(--muted); }
+.wd-pages-box[open] summary::after { content: "\2212"; }
+.wd-pages-box summary:focus-visible { outline: 2px solid var(--blue-600); outline-offset: 2px; }
+.wd-code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.85rem; font-weight: 700; background: var(--navy-900); color: #fff; padding: 0.2rem 0.5rem; border-radius: 3px; }
+.wd-pages-in { padding: 0 1rem 1rem; }
+.wd-pages-in h4 { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 1rem 0 0.5rem; }
+.wd-pages { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.4rem; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); }
+.wd-pages li { margin: 0; }
+.wd-pages a, .wd-pages .wd-off { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.6rem; min-width: 0; padding: 0.5rem 0.7rem; background: #fff; border: 1px solid var(--line); border-radius: 2px; text-decoration: none; color: var(--ink); }
+.wd-pages a:hover { border-color: var(--blue-600); color: var(--blue-600); }
+.wd-pages .wd-off { color: var(--muted); }
+.wd-pages a > span:nth-child(2), .wd-pages .wd-off > span:nth-child(2) { order: 1; font-weight: 600; }
+.wd-pages .wd-go { order: 2; }
+.wd-pages .wd-path { order: 3; width: 100%; overflow-wrap: anywhere; }
+.wd-path { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.78rem; color: var(--muted); }
+.wd-go { margin-left: auto; }
+.wd-note { font-size: 0.85rem; color: var(--muted); margin: 0.9rem 0 0; }
