@@ -52,6 +52,7 @@ Also exists: projects/allaboutpdf.html, projects/retailer-pos.html (not in carou
 - Branch `website-design-build` (2026-12-18): check, then merge. Website design & build page: add real client names, screenshots, page maps, tools, live links (all three cards are samples). Confirm services list (design, build, maintenance) and the "How a project goes" steps.
 - AnyJuanApp: add Google Play link, video, screenshots, description; replace sample picture.
 - AnyJuanPOS: add back installable / internet details once confirmed what it really does. Check the YouTube ad itself does not say offline.
+- BEFORE MERGING branch website-design-build: delete `wrangler.jsonc` (added only so Cloudflare Previews can build the branch; production has no config file in the repo).
 - AI assistant: only a chip "AI assistant (in planning)" in card i.; make it a project when a demo exists.
 
 ## Log
