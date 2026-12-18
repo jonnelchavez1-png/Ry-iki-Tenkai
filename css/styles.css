@@ -970,3 +970,5 @@ html.js .wd-arrow { display: inline-flex; }
 .wd-slider.is-single .wd-arrow, .wd-slider.is-single .wd-bar { display: none; }
 @media (max-width: 52rem) { .wd-body { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .wd-track { scroll-behavior: auto; } }
+
+.wd-confidential { margin-top: 1rem; max-width: 44rem; padding: 0.8rem 1rem; border-left: 3px solid var(--accent, #b8893a); background: var(--paper); font-size: 0.95rem; color: var(--ink); }
