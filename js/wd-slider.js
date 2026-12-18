@@ -1,0 +1,45 @@
+/* Website design & build: each website card has a screenshot slider with < > buttons.
+   The row is a normal scrolling list (CSS scroll-snap), so swipe, trackpad and keyboard work too.
+   Without JavaScript the screenshots still scroll sideways and the buttons stay hidden. */
+(function () {
+  'use strict';
+  var sliders = [].slice.call(document.querySelectorAll('.wd-slider'));
+  sliders.forEach(function (root) {
+    var track = root.querySelector('.wd-track'), slides = [].slice.call(track.children),
+        prev = root.querySelector('.wd-prev'), next = root.querySelector('.wd-next'),
+        count = root.querySelector('.wd-count'), dots = root.querySelector('.wd-dots'),
+        reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+    if (slides.length < 2) { root.classList.add('is-single'); return; }
+    slides.forEach(function (s, i) {
+      var d = document.createElement('button');
+      d.type = 'button'; d.className = 'wd-dot'; d.setAttribute('aria-label', 'Go to screen ' + (i + 1));
+      d.addEventListener('click', function () { to(i); });
+      dots.appendChild(d);
+    });
+    function w() { return track.clientWidth; }
+    function index() { return Math.max(0, Math.min(slides.length - 1, Math.round(track.scrollLeft / w()))); }
+    function to(i) {
+      i = Math.max(0, Math.min(slides.length - 1, i));
+      track.scrollTo({ left: i * w(), behavior: reduce && reduce.matches ? 'auto' : 'smooth' });
+    }
+    function ui() {
+      var i = index();
+      count.textContent = (i + 1) + ' / ' + slides.length;
+      [].forEach.call(dots.children, function (d, k) { d.className = 'wd-dot' + (k === i ? ' on' : ''); if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
+      prev.disabled = i === 0; next.disabled = i === slides.length - 1;
+    }
+    prev.addEventListener('click', function () { to(index() - 1); });
+    next.addEventListener('click', function () { to(index() + 1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); to(index() - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); to(index() + 1); }
+    });
+    var ticking = false;
+    track.addEventListener('scroll', function () {
+      if (ticking) return; ticking = true;
+      requestAnimationFrame(function () { ticking = false; ui(); });
+    }, { passive: true });
+    if ('ResizeObserver' in window) new ResizeObserver(function () { to(index()); ui(); }).observe(track);
+    ui();
+  });
+})();
