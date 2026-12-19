@@ -17,13 +17,14 @@
       dots.appendChild(d);
     });
     function w() { return track.clientWidth; }
-    function index() { return Math.max(0, Math.min(slides.length - 1, Math.round(track.scrollLeft / w()))); }
+    var cur = 0, lock = false, lockTimer = 0;
+    function index() { return lock ? cur : Math.max(0, Math.min(slides.length - 1, Math.round(track.scrollLeft / w()))); }
     function to(i) {
       i = Math.max(0, Math.min(slides.length - 1, i));
       track.scrollTo({ left: i * w(), behavior: reduce && reduce.matches ? 'auto' : 'smooth' });
     }
     function ui() {
-      var i = index();
+      var i = index(); cur = i;
       count.textContent = (i + 1) + ' / ' + slides.length;
       [].forEach.call(dots.children, function (d, k) { d.className = 'wd-dot' + (k === i ? ' on' : ''); if (k === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current'); });
       prev.disabled = i === 0; next.disabled = i === slides.length - 1;
@@ -39,7 +40,13 @@
       if (ticking) return; ticking = true;
       requestAnimationFrame(function () { ticking = false; ui(); });
     }, { passive: true });
-    if ('ResizeObserver' in window) new ResizeObserver(function () { to(index()); ui(); }).observe(track);
+    /* When the size changes (rotating a phone, resizing the window) stay on the same slide. */
+    var lastW = w();
+    if ('ResizeObserver' in window) new ResizeObserver(function () {
+      if (w() === lastW) return; lastW = w();
+      lock = true; track.scrollTo({ left: cur * w(), behavior: 'auto' }); ui();
+      clearTimeout(lockTimer); lockTimer = setTimeout(function () { lock = false; ui(); }, 200);
+    }).observe(track);
     ui();
   });
   /* Phone view strips: a row of phone screenshots, arrows move by one phone. */
