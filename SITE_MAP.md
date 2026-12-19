@@ -55,6 +55,7 @@ Also exists: projects/allaboutpdf.html, projects/retailer-pos.html (not in carou
 - AI assistant: only a chip "AI assistant (in planning)" in card i.; make it a project when a demo exists.
 
 ## Log
+- 2026-12-19 (branch website-design-build): Tinker (js/chat.js, v=11 on every page) now knows: website design & build (two setups: existing domain/hosting vs full setup as a separate package, pricing via Book a call or email), examples (Gladys De Chavez's portfolio and this site; client personal info/credentials are confidential), Book a call link in contact/rates answers, and the AI assistant being only "in planning". New entries: website-setup, website-examples, ai-assistant. Older pages (tools, experience, small-tools) had chat.js v=6; now v=11.
 - 2026-12-19 (branch): `wrangler.jsonc` deleted (was only for Cloudflare Previews). Preview of website-design-build checked and approved by owner; ready to merge to main. Mark items Done only after the live site is confirmed.
 - 2026-12-19 (branch): Phone view row now shows 4 phones at a time on desktop (CSS v=20261219b).
 - 2026-12-19 (branch): Gladys card now has every page: 12 desktop slides (Home, Services, About, Work, 5 sample project windows, Credentials Training & Honors, Contact, Request CV) + 9 phone screens; her email/LinkedIn are hidden on the Contact shots; certificate images are not shown. Card 3 (jldechavezworks.com) = real Home desktop + phone shots and 2 short lines (what it is, built with). Slider keeps its slide on resize (js/wd-slider.js v=4).
