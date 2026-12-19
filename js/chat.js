@@ -12,10 +12,12 @@
   var PHONE_TEL = '+639461301672';
   var LINKEDIN = 'https://www.linkedin.com/in/nhe1l';
 
+  var BOOK = 'https://meet.jldechavezworks.com';
   var contactHtml =
     'Email: <a href="mailto:' + EMAIL + '">' + EMAIL + '</a><br>' +
     'Phone: <a href="tel:' + PHONE_TEL + '">' + PHONE_DISPLAY + '</a><br>' +
-    'LinkedIn: <a href="' + LINKEDIN + '" target="_blank" rel="noopener">linkedin.com/in/nhe1l</a>';
+    'LinkedIn: <a href="' + LINKEDIN + '" target="_blank" rel="noopener">linkedin.com/in/nhe1l</a><br>' +
+    'Prefer to talk it through? <a href="' + BOOK + '" target="_blank" rel="noopener">Book a call</a>';
 
   var ASK_BUSINESS = 'Tell Tinker about my business';
 
@@ -116,9 +118,21 @@
       a: 'AnyJuanPOS is a web-based point-of-sale and business management app with a dashboard for income and expenses. It isn&rsquo;t only for retailers: it can be modified to fit your business. You can use it on mobile, tablet, PC or laptop. A trial or testing is available on request: email <a href="mailto:' + EMAIL + '?subject=AnyJuanPOS%3A%20trial%20or%20question">' + EMAIL + '</a>. More on the <a href="/projects/anyjuanpos">project page</a>.',
       next: [ASK_BUSINESS, 'How can I contact you?'] },
 
-    { id: 'websites', keys: ['website design', 'web design', 'build a website', 'build me a website', 'make a website', 'create a website', 'need a website', 'website', 'landing page', 'one page site', 'domain', 'hosting', 'maintenance', 'web developer'],
-      a: 'Yes. Jonnel designs and builds websites for businesses (on your own domain or a new one) and personal portfolio or one-page sites. The domain and hosting stay in your name. He can set things up on your account with temporary access and remove it when done, and after launch you can run the site yourself or keep him for maintenance. See <a href="/projects/website-design-build">Website design &amp; build</a>, or email <a href="mailto:' + EMAIL + '?subject=Website%20design%20%26%20build">' + EMAIL + '</a>.',
-      next: ['How can I contact you?', 'What tools do you use?'] },
+    { id: 'websites', keys: ['website design', 'web design', 'build a website', 'build me a website', 'make a website', 'create a website', 'need a website', 'website', 'landing page', 'one page site', 'domain', 'hosting', 'maintenance', 'web developer', 'web designer', 'portfolio site', 'build websites', 'build website', 'design websites', 'make websites', 'do websites', 'websites for businesses'],
+      a: 'Yes. Jonnel designs and builds websites for businesses and for individuals (a personal portfolio or one-page site), and can keep the site running after launch. He can build it on the domain and hosting you already have, or set up a new domain and hosting for you as a separate package. Either way they stay in your name. See <a href="/projects/website-design-build">Website design &amp; build</a>, or <a href="' + BOOK + '" target="_blank" rel="noopener">book a call</a>.',
+      next: ['How does the domain and hosting work?', 'Which websites have you built?', 'How can I contact you?'] },
+
+    { id: 'website-setup', keys: ['existing domain', 'own domain', 'my domain', 'my own domain', 'new domain', 'domain and hosting', 'buy a domain', 'register a domain', 'full setup', 'full set up', 'website package', 'website price', 'website pricing', 'website cost', 'how much is a website', 'how much for a website', 'how much for the website', 'how does the domain', 'temporary access', 'already have a domain', 'have a domain', 'i have a domain', 'have my own domain', 'existing hosting', 'have hosting', 'connect my website', 'connect it to my domain'],
+      a: 'There are two ways. <b>1. Use your existing domain and hosting:</b> Jonnel builds the site and connects it to what you already have, using temporary access that he removes once the site is live. <b>2. Full setup:</b> if you don&rsquo;t have a domain or hosting yet, or want them chosen and set up for you, he can do that too, under your own account. This is a separate package with its own pricing. After launch you can manage the site yourself or keep him on for maintenance. For pricing, <a href="' + BOOK + '" target="_blank" rel="noopener">book a call</a> or email <a href="mailto:' + EMAIL + '?subject=Website%20design%20%26%20build">' + EMAIL + '</a>.',
+      next: ['Which websites have you built?', 'How can I contact you?'] },
+
+    { id: 'website-examples', keys: ['gladys', 'websites you built', 'websites you made', 'websites have you built', 'website have you built', 'website examples', 'sample websites', 'previous websites', 'client websites', 'client website', 'websites built', 'how was this website built', 'how is this site built', 'how is this website built', 'who built this website', 'this website built'],
+      a: 'Two live examples are on the <a href="/projects/website-design-build">Website design &amp; build</a> page, with screenshots of every page on desktop and phone: Gladys De Chavez&rsquo;s personal portfolio (<a href="https://gladys.jldechavezworks.com" target="_blank" rel="noopener">gladys.jldechavezworks.com</a>, finance and virtual assistance) and this portfolio, jldechavezworks.com. Both are plain HTML, CSS and JavaScript with no framework. For client and company safety, Jonnel doesn&rsquo;t show clients&rsquo; personal information or work credentials such as logins; those are confidential.',
+      next: ['How does the domain and hosting work?', 'How can I contact you?'] },
+
+    { id: 'ai-assistant', keys: ['ai assistant', 'ai chatbot', 'custom chatbot', 'chatbot for my business', 'ai agent', 'assistant in planning', 'ai bot'],
+      a: 'An AI assistant is listed as in planning under ongoing development on the home page, so there is nothing to try yet and no details to share. For questions, email <a href="mailto:' + EMAIL + '?subject=AI%20assistant">' + EMAIL + '</a>.',
+      next: ['Tell me about your projects', 'How can I contact you?'] },
 
     { id: 'anyjuanapp', keys: ['anyjuanapp', 'any juan app', 'google play', 'play store', 'android app', 'small store', 'sari-sari', 'sari sari', 'mini pos'],
       a: 'AnyJuanApp is a simpler, mini version of AnyJuanPOS for small stores and for business owners who aren&rsquo;t comfortable with technology. It is available on Google Play. The details page is still being filled in, so for questions email <a href="mailto:' + EMAIL + '?subject=AnyJuanApp%3A%20question">' + EMAIL + '</a>.',
@@ -182,7 +196,7 @@
       next: ['How can I contact you?', ASK_BUSINESS] },
 
     { id: 'rates', keys: ['rate', 'price', 'pricing', 'cost', 'how much', 'salary', 'fee', 'budget', 'quote', 'cheap', 'expensive'],
-      a: 'Rates aren&rsquo;t listed on the site because they depend on the work. Send a short description of what you need to <a href="mailto:' + EMAIL + '">' + EMAIL + '</a> and Jonnel will reply.',
+      a: 'Rates aren&rsquo;t listed on the site because they depend on the work. Send a short description of what you need to <a href="mailto:' + EMAIL + '">' + EMAIL + '</a> and Jonnel will reply, or <a href="' + BOOK + '" target="_blank" rel="noopener">book a call</a>. Website projects are priced by package (existing domain and hosting, or full setup).',
       next: ['How can I contact you?'] },
 
     { id: 'contact', keys: ['contact', 'email', 'phone', 'call', 'number', 'reach', 'linkedin', 'message', 'talk', 'text', 'speak', 'meet'],
