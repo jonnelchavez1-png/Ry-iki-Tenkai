@@ -972,3 +972,33 @@ html.js .wd-arrow { display: inline-flex; }
 @media (prefers-reduced-motion: reduce) { .wd-track { scroll-behavior: auto; } }
 
 .wd-confidential { margin-top: 1rem; max-width: 44rem; padding: 0.8rem 1rem; border-left: 3px solid var(--accent, #b8893a); background: var(--paper); font-size: 0.95rem; color: var(--ink); }
+
+/* Book a call buttons (additive) */
+.cta-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+@media (max-width: 36rem) { .cta-actions { width: 100%; flex-direction: column; align-items: stretch; } .cta-actions .btn { justify-content: space-between; } }
+.contact-book { margin-top: 2.25rem; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 2rem; }
+.contact-book p { margin: 0; color: #c5d3e0; max-width: 28rem; }
+@media (max-width: 36rem) { .contact-book { flex-direction: column; align-items: stretch; } .contact-book .btn { justify-content: space-between; } }
+
+/* website cards: tall desktop shots fill the frame from the top */
+.wd-stage.is-tall img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; object-position: top; }
+
+/* Phone view strip inside website cards (additive) */
+.wd-phones { margin-top: 1.1rem; }
+.wd-phones-title { margin: 0 0 0.6rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); }
+.wd-pviewport { position: relative; }
+.wd-ptrack { list-style: none; margin: 0; padding: 0.2rem 0.1rem 0.4rem; display: flex; gap: 0.9rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.wd-ptrack::-webkit-scrollbar { display: none; }
+.wd-ptrack:focus-visible { outline: 2px solid var(--blue-600); outline-offset: 3px; }
+.wd-pslide { flex: 0 0 calc((100% - 1.8rem) / 3); scroll-snap-align: start; min-width: 0; margin: 0; }
+.wd-pslide .shot-fig { margin: 0; }
+.wd-pshot { display: block; border: 4px solid #1b2430; border-radius: 1.1rem; overflow: hidden; background: #e8edf3; line-height: 0; }
+.wd-pshot img { width: 100%; height: auto; display: block; }
+.wd-pslide figcaption { font-size: 0.85rem; color: var(--muted); margin-top: 0.45rem; text-align: center; }
+.wd-pslide figcaption strong { color: var(--ink); }
+.wd-pviewport .wd-arrow { top: 38%; }
+.wd-pprev { left: -0.6rem; }
+.wd-pnext { right: -0.6rem; }
+.wd-phones.is-single .wd-arrow { display: none !important; }
+.wd-phones.is-single .wd-pslide { flex-basis: 34%; }
+@media (max-width: 36rem) { .wd-pslide { flex-basis: 56%; } .wd-phones.is-single .wd-pslide { flex-basis: 56%; } .wd-pprev { left: 0.25rem; } .wd-pnext { right: 0.25rem; } }

@@ -42,4 +42,28 @@
     if ('ResizeObserver' in window) new ResizeObserver(function () { to(index()); ui(); }).observe(track);
     ui();
   });
+  /* Phone view strips: a row of phone screenshots, arrows move by one phone. */
+  [].forEach.call(document.querySelectorAll('.wd-phones'), function (root) {
+    var track = root.querySelector('.wd-ptrack'), prev = root.querySelector('.wd-pprev'), next = root.querySelector('.wd-pnext');
+    var items = track.children;
+    if (items.length < 2) { root.classList.add('is-single'); return; }
+    function step() { var a = items[0], b = items[1]; return b.offsetLeft - a.offsetLeft; }
+    function ui() {
+      var max = track.scrollWidth - track.clientWidth - 2;
+      prev.disabled = track.scrollLeft <= 2; next.disabled = track.scrollLeft >= max;
+    }
+    function go(dir) {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      track.scrollTo({ left: track.scrollLeft + dir * step(), behavior: reduce ? 'auto' : 'smooth' });
+    }
+    prev.addEventListener('click', function () { go(-1); });
+    next.addEventListener('click', function () { go(1); });
+    track.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(1); }
+    });
+    track.addEventListener('scroll', function () { requestAnimationFrame(ui); }, { passive: true });
+    if ('ResizeObserver' in window) new ResizeObserver(ui).observe(track);
+    ui();
+  });
 })();
