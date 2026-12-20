@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768" role="img" aria-label="AnyJuanMEET">
+  <defs>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="768" height="768">
+      <rect width="768" height="768" fill="#fff"/>
+      <circle cx="379" cy="422" r="177" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#cut)" stroke-width="22" stroke-linejoin="round">
+    <polygon fill="#012d7c" stroke="#012d7c" points="86,152 300,32 318,50 318,634 98,736 86,724"/>
+    <polygon fill="#1a70fd" stroke="#1a70fd" points="672,152 458,32 440,50 440,634 660,736 672,724"/>
+  </g>
+  <path d="M302 402 L356 456 L464 330" fill="none" stroke="#4b87ff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
