@@ -55,6 +55,7 @@ Also exists: projects/allaboutpdf.html, projects/retailer-pos.html (not in carou
 - AI assistant: only a chip "AI assistant (in planning)" in card i.; make it a project when a demo exists.
 
 ## Log
+- 2026-12-19 (branch cleanup-unused-files): removed 71 unused files (~5.3 MB): old root styles.css/services.js/enhancements.css/tools-gate.js, js/photo-grid.js + css/photo-grid.css, projects/retailer-pos.html (still redirects to AnyJuanPOS via _redirects), unused photo-grid -lg/-full variants (photo-19-full and the photo-NN.webp set stay), old POS sign-in images, offline-sync.webp, unused logos, anyjuanpdf-icon.webp. All 13 pages checked: no 404s, no JS errors.
 - 2026-12-19 (branch website-design-build): Tinker (js/chat.js, v=11 on every page) now knows: website design & build (two setups: existing domain/hosting vs full setup as a separate package, pricing via Book a call or email), examples (Gladys De Chavez's portfolio and this site; client personal info/credentials are confidential), Book a call link in contact/rates answers, and the AI assistant being only "in planning". New entries: website-setup, website-examples, ai-assistant. Older pages (tools, experience, small-tools) had chat.js v=6; now v=11.
 - 2026-12-19 (branch): `wrangler.jsonc` deleted (was only for Cloudflare Previews). Preview of website-design-build checked and approved by owner; ready to merge to main. Mark items Done only after the live site is confirmed.
 - 2026-12-19 (branch): Phone view row now shows 4 phones at a time on desktop (CSS v=20261219b).
