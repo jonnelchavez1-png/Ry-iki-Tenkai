@@ -135,7 +135,7 @@
       next: ['Tell me about your projects', 'How can I contact you?'] },
 
     { id: 'anyjuanapp', keys: ['anyjuanapp', 'any juan app', 'google play', 'play store', 'android app', 'small store', 'sari-sari', 'sari sari', 'mini pos'],
-      a: 'AnyJuanApp is a simpler, mini version of AnyJuanPOS for small businesses and small stores, and for owners who aren&rsquo;t comfortable with technology. It is an app on Google Play, so there is no server to set up. It works offline, and you can save your data and restore it. The details page is still being filled in, so for questions email <a href="mailto:' + EMAIL + '?subject=AnyJuanApp%3A%20question">' + EMAIL + '</a>.',
+      a: 'AnyJuanApp is a simpler, mini version of AnyJuanPOS for small businesses and small stores, and for owners who aren&rsquo;t comfortable with technology. It is an app on Google Play, so there is no server to set up. It works offline, and you can save your data and restore it. Details are coming soon. For questions, email <a href="mailto:' + EMAIL + '?subject=AnyJuanApp%3A%20question">' + EMAIL + '</a>.',
       next: ['Can I try AnyJuanPOS?', 'How can I contact you?'] },
 
     // ---- "what slows you down" answers, used after a business is described (and any time) ----
