@@ -41,20 +41,26 @@ Also exists: projects/allaboutpdf.html, projects/retailer-pos.html (not in carou
 
 ## Facts
 (Jonnel to fill: employers, dates, metrics, tools. Do not invent.)
+- AnyJuanPOS (confirmed by Jonnel 2026-12-20): web app only, with its own server. Works offline. Installable from the browser if the user wants it as an app on a phone.
+- AnyJuanApp (confirmed 2026-12-20): app on Google Play for small businesses, no server, works offline, can save data and restore it.
 
 ## Locked
 (Jonnel to fill: anything that must not change without explicit approval.)
 
 ## Pending
-- AnyJuanMEET: send the SVG logo for a sharper icon (current one is cropped from a screenshot). Add a live demo link if one should be public.
+- AnyJuanMEET: add a live demo link if one should be public. (SVG logo applied 2026-12-20.)
 - Confirm 2026-11-22 changes work after upload (card iv diagram, "Ongoing development" wording).
 - Confirm 2026-11-28 photo intro and project cards work live.
-- Branch `website-design-build` (2026-12-18): check, then merge. Website design & build page: add real client names, screenshots, page maps, tools, live links (all three cards are samples). Confirm services list (design, build, maintenance) and the "How a project goes" steps.
-- AnyJuanApp: add Google Play link, video, screenshots, description; replace sample picture.
-- AnyJuanPOS: add back installable / internet details once confirmed what it really does. Check the YouTube ad itself does not say offline.
+- Website design & build page: card 1 is still a sample (real client later). Confirm services list (design, build, maintenance) and the "How a project goes" steps. Merged to main 2026-12-19.
+- AnyJuanApp: add Google Play link, video, screenshots, fuller description; replace sample picture.
+- AnyJuanPOS: the YouTube ad was not checked against the new offline wording; confirm it does not contradict it.
+- After merge of 2026-12-20 changes, check on the live site: Google Fonts and the YouTube video still load (new CSP in `_headers`; if either breaks, remove the Content-Security-Policy line). The 404 page only shows if the Worker is set to `not_found_handling = 404-page` (dashboard/deploy command); until then Cloudflare's default 404 appears.
+- Open from audit: phone number is still visible on pages (removed only from structured data); old branches add-anyjuanclerk-replace-document-processor and feature/anyjuandraft-portfolio not deleted.
 - AI assistant: only a chip "AI assistant (in planning)" in card i.; make it a project when a demo exists.
 
 ## Log
+- 2026-12-20 (branch site-updates-1220): POS page, home and Tinker now say it works offline, has its own server and can be installed from the browser. AnyJuanApp (home, stub page, Tinker): small businesses, no server, offline, save and restore data. AnyJuanMEET SVG logo applied (assets/anyjuanmeet-icon.svg replaces the PNG). Audit fixes: Content-Security-Policy and Permissions-Policy in `_headers` (tested on all pages, no violations), `/tools` removed from sitemap.xml (page is noindex), phone number removed from index.html structured data only, new noindex 404.html. CSS v=20261220a.
+- 2026-12-20 (branch site-updates-1220): Unfinished items now show only a short label (Coming soon / Planned / Ongoing), with no guide text: Website design & build card 1 and intro, AnyJuanApp stub details, home AnyJuanApp media line, Tinker anyjuanapp answer, automation-integration and small-tools pages. Rule: do not add explanatory text to unfinished items.
 - 2026-12-19 (branch cleanup-unused-files): removed 71 unused files (~5.3 MB): old root styles.css/services.js/enhancements.css/tools-gate.js, js/photo-grid.js + css/photo-grid.css, projects/retailer-pos.html (still redirects to AnyJuanPOS via _redirects), unused photo-grid -lg/-full variants (photo-19-full and the photo-NN.webp set stay), old POS sign-in images, offline-sync.webp, unused logos, anyjuanpdf-icon.webp. All 13 pages checked: no 404s, no JS errors.
 - 2026-12-19 (branch website-design-build): Tinker (js/chat.js, v=11 on every page) now knows: website design & build (two setups: existing domain/hosting vs full setup as a separate package, pricing via Book a call or email), examples (Gladys De Chavez's portfolio and this site; client personal info/credentials are confidential), Book a call link in contact/rates answers, and the AI assistant being only "in planning". New entries: website-setup, website-examples, ai-assistant. Older pages (tools, experience, small-tools) had chat.js v=6; now v=11.
 - 2026-12-19 (branch): `wrangler.jsonc` deleted (was only for Cloudflare Previews). Preview of website-design-build checked and approved by owner; ready to merge to main. Mark items Done only after the live site is confirmed.

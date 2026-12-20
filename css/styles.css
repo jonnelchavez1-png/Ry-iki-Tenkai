@@ -1002,3 +1002,8 @@ html.js .wd-arrow { display: inline-flex; }
 .wd-phones.is-single .wd-arrow { display: none !important; }
 .wd-phones.is-single .wd-pslide { flex-basis: 34%; }
 @media (max-width: 36rem) { .wd-pslide { flex-basis: 56%; } .wd-phones.is-single .wd-pslide { flex-basis: 56%; } .wd-pprev { left: 0.25rem; } .wd-pnext { right: 0.25rem; } }
+
+/* 404 page (additive) */
+.page-hero .cta-actions { margin-top: 1.75rem; }
+body.page-404 { min-height: 100vh; display: flex; flex-direction: column; }
+body.page-404 main { flex: 1; }

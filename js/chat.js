@@ -115,7 +115,7 @@
       next: ['Can I try AnyJuanPOS?', ASK_BUSINESS, 'How can I contact you?'] },
 
     { id: 'pos', keys: ['anyjuanpos', 'any juan', 'pos', 'point of sale', 'trial', 'demo', 'test', 'testing', 'try', 'tablet', 'mobile', 'customize', 'customise', 'modify', 'different business', 'any business', 'cashier'],
-      a: 'AnyJuanPOS is a web-based point-of-sale and business management app with a dashboard for income and expenses. It isn&rsquo;t only for retailers: it can be modified to fit your business. You can use it on mobile, tablet, PC or laptop. A trial or testing is available on request: email <a href="mailto:' + EMAIL + '?subject=AnyJuanPOS%3A%20trial%20or%20question">' + EMAIL + '</a>. More on the <a href="/projects/anyjuanpos">project page</a>.',
+      a: 'AnyJuanPOS is a web-based point-of-sale and business management app with a dashboard for income and expenses. It isn&rsquo;t only for retailers: it can be modified to fit your business. You can use it on mobile, tablet, PC or laptop. It is a web app with its own server, it works offline, and you can install it from your browser if you want it as an app on your phone. A trial or testing is available on request: email <a href="mailto:' + EMAIL + '?subject=AnyJuanPOS%3A%20trial%20or%20question">' + EMAIL + '</a>. More on the <a href="/projects/anyjuanpos">project page</a>.',
       next: [ASK_BUSINESS, 'How can I contact you?'] },
 
     { id: 'websites', keys: ['website design', 'web design', 'build a website', 'build me a website', 'make a website', 'create a website', 'need a website', 'website', 'landing page', 'one page site', 'domain', 'hosting', 'maintenance', 'web developer', 'web designer', 'portfolio site', 'build websites', 'build website', 'design websites', 'make websites', 'do websites', 'websites for businesses'],
@@ -135,7 +135,7 @@
       next: ['Tell me about your projects', 'How can I contact you?'] },
 
     { id: 'anyjuanapp', keys: ['anyjuanapp', 'any juan app', 'google play', 'play store', 'android app', 'small store', 'sari-sari', 'sari sari', 'mini pos'],
-      a: 'AnyJuanApp is a simpler, mini version of AnyJuanPOS for small stores and for business owners who aren&rsquo;t comfortable with technology. It is available on Google Play. The details page is still being filled in, so for questions email <a href="mailto:' + EMAIL + '?subject=AnyJuanApp%3A%20question">' + EMAIL + '</a>.',
+      a: 'AnyJuanApp is a simpler, mini version of AnyJuanPOS for small businesses and small stores, and for owners who aren&rsquo;t comfortable with technology. It is an app on Google Play, so there is no server to set up. It works offline, and you can save your data and restore it. Details are coming soon. For questions, email <a href="mailto:' + EMAIL + '?subject=AnyJuanApp%3A%20question">' + EMAIL + '</a>.',
       next: ['Can I try AnyJuanPOS?', 'How can I contact you?'] },
 
     // ---- "what slows you down" answers, used after a business is described (and any time) ----
